@@ -18,3 +18,5 @@ A live full-stack serverless web application built and deployed by **Siya Sarate
 
 ## Verification
 - Base status, `?action=modules`, and `?action=greet&name=Siya` endpoints verified live through the S3 frontend dashboard.
+## Demo Video 
+https://drive.google.com/file/d/1KDFQKLAF3iXaJk2tIfQ3EpzvFJnmOIN1/view?usp=sharing
